@@ -1,6 +1,35 @@
 {
  "stories": [
   {
+   "slug": "microbiome-maturation",
+   "title": "Heritability of gut microbiome maturation and microbial function in a pig pedigree",
+   "summary": "After weaning, the gut microbiota of a young pig changes week by week toward the community of an older animal. Pigs differ in how far along this path they are at a given age, how fast they move along it, and how much their community fluctuates on the way. We asked whether these differences are inherited. In 78 pigs from a structured pedigree, each sampled up to eight times between weeks 3 and 24 after weaning, several per-pig summaries of maturation were heritable, with the strongest estimates near 0.5. Heritability was also higher for the microbiome's metabolic pathways than for the individual microbes or genes.",
+   "image": "stories/microbiome-maturation/docs/img/pl_overview.png",
+   "doi": "10.1186/s40168-026-02599-z",
+   "added": "2026-12-14",
+   "paper": {
+    "title": "Host genetics contributes to microbiome maturation trajectories and pathway-level function in swine",
+    "authors": [
+     "Christian Maltecca",
+     "Chiara Gini",
+     "Jacob Musa",
+     "MaryKate H. Byrd",
+     "Luiz F. Brito",
+     "Jay S. Johnson",
+     "Jicai Jiang",
+     "Francesco Tiezzi"
+    ],
+    "year": 2026,
+    "date": "2026-12-09",
+    "venue": "Microbiome",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.1186/s40168-026-02599-z",
+    "oa_url": null
+   }
+  },
+  {
    "slug": "sow-heat-guilds",
    "title": "Functional guilds of the sow gut microbiome under heat stress in two genetic lines",
    "summary": "Heat stress lowers milk production, feed intake, and piglet growth in lactating sows. We asked how the gut microbiome responds in sows that are genetically tolerant or sensitive to heat, reading its genes, their activity, and the metabolites it produces. Grouping thousands of these features into a few dozen functional guilds made the data analyzable in 25 animals. The gut's function reorganized steadily through the heat challenge, and it did so the same way in both genetic lines.",

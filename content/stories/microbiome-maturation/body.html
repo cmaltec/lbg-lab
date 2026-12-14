@@ -1,0 +1,35 @@
+<p><img alt="The pedigree of 78 pigs, the change of their fecal microbiome over eight samples after weaning, and the path from samples to heritability" src="stories/microbiome-maturation/docs/img/pl_overview.png" loading="lazy" /></p>
+<h2>In short</h2>
+<p>After weaning, the gut microbiota of a young pig changes week by week toward the community of an older animal. Pigs differ in how far along this path they are at a given age, how fast they move along it, and how much their community fluctuates on the way. We asked whether these differences are inherited. In 78 pigs from a structured pedigree, each sampled up to eight times between weeks 3 and 24 after weaning, several per-pig summaries of maturation were heritable, with the strongest estimates near 0.5. Heritability was also higher for the microbiome's metabolic pathways than for the individual microbes or genes.</p>
+<h2>The study</h2>
+<ul>
+<li><strong>The pigs.</strong> 78 female replacement gilts from seven sires and 13 litters. Comparing half-sibs (same sire, different litter) with full-sibs (same litter) separates genetic resemblance from the shared environment of a litter.</li>
+<li><strong>Sampling.</strong> Fecal samples at eight scheduled visits between weeks 3 and 24 after weaning, sequenced by shotgun metagenomics. Of the 624 planned samples, 500 were collected.</li>
+<li><strong>What was measured.</strong> From the sequences we assembled 633 bacterial genomes (metagenome-assembled genomes, MAGs) and counted about 7,000 bacterial gene families (KEGG orthologs) and 377 metabolic pathways (KEGG modules).</li>
+<li><strong>Maturation descriptors.</strong> Each pig's series of samples was summarized into 24 numbers in six groups. Examples are how old its microbiome looks compared with pigs sampled at the same age (microbiome-for-age z-score, MAZ), how fast its community moves toward the week-24 community (convergence slope), and how much the community changes from one visit to the next (volatility).</li>
+<li><strong>Heritability.</strong> We estimated how much of the variation in each descriptor follows the pedigree with the animal model used in livestock breeding, and tested each estimate by permuting animal identities against the pedigree.</li>
+</ul>
+<h2>What we found</h2>
+<p><img alt="Heritability of microbiome age, speed of convergence, and volatility, with standard errors" src="stories/microbiome-maturation/docs/img/pl_descriptors.png" loading="lazy" /></p>
+<p><strong>Maturation is partly inherited.</strong> Of the 21 descriptors that could be analyzed, 11 were significantly heritable. Three passed the strictest correction for testing many descriptors at once: microbiome age (MAZ mean, heritability 0.51), the speed of convergence measured by Aitchison distance (0.49), and volatility (0.44). Sharing a litter added no significant resemblance beyond relatedness. With 78 pigs the standard errors are wide (0.21 to 0.27 for these descriptors), so the presence of additive variance across the descriptors is firmer than any single value.</p>
+<p><img alt="Heritability of microbiome age and of two convergence slopes in weeks 3 to 12 and weeks 15 to 24 after weaning" src="stories/microbiome-maturation/docs/img/pl_age_windows.png" loading="lazy" /></p>
+<p><strong>Different descriptors are inherited at different ages.</strong> Microbiome age was heritable in the early weeks after weaning (weeks 3 to 12, 73 pigs, heritability 0.36). The speed of convergence was heritable in the later weeks (weeks 15 to 24, 57 pigs, 0.29 and 0.35 for the two distance measures). A random regression model over all visits did not detect a steady rise of heritability with age.</p>
+<p><img alt="Median heritability of bacterial genomes, genera, families, gene families, and metabolic pathways" src="stories/microbiome-maturation/docs/img/pl_levels.png" loading="lazy" /></p>
+<p><strong>Pathways carry more inherited signal than microbes.</strong> The median heritability was 0.12 for individual bacterial genomes, 0.15 for gene families, and 0.32 for metabolic pathways. Grouping gene families at random would give a median of about 0.22, so grouping alone does not explain the pathway value. Grouping bacterial genomes by genus or family did not raise heritability (0.12 and 0.13).</p>
+<p><strong>The size of the effect.</strong> Selecting the top 20% of animals on estimated breeding values, at the accuracy reached for the sires in this study, would change microbiome age by about 0.62 phenotypic standard deviations per generation, and the other heritable descriptors by 0.38 to 0.53. These are projections from the estimates, of the same order as for production traits of moderate heritability, not changes anyone has measured.</p>
+<h2>What comes next</h2>
+<ul>
+<li><strong>Links to performance.</strong> Whether selecting on these descriptors is useful depends on their genetic correlation with growth and other breeding goals. Growth after weaning was not recorded here, so this needs cohorts with performance records.</li>
+<li><strong>Larger, genotyped populations.</strong> With seven sire families, heritabilities below about 0.25 cannot be detected. Larger pedigreed or genotyped cohorts would sharpen the estimates and test whether they hold in other populations.</li>
+<li><strong>Recovery after disturbance.</strong> All pigs received one antibiotic course in their water after week 17; their microbiota shifted at week 21 and recovered by week 24. Cohorts with planned disturbances could test whether the depth of such a shift and the speed of recovery are heritable.</li>
+<li><strong>A stricter test of the pathway signal.</strong> A permutation test that refits the model for each random grouping of gene families would confirm that the higher heritability of pathways reflects how function is organized.</li>
+</ul>
+<h2>Glossary</h2>
+<ul>
+<li><strong>Heritability:</strong> the share of the differences between animals explained by additive genetic differences, from 0 (none) to 1 (all).</li>
+<li><strong>Metagenome-assembled genome (MAG):</strong> the genome of one bacterial population, assembled from sequencing all the DNA in a sample.</li>
+<li><strong>Metabolic pathway (KEGG module):</strong> a set of genes that together carry out one function, such as making an amino acid.</li>
+<li><strong>Microbiome-for-age z-score (MAZ):</strong> how much older or younger a pig's microbiome looks than those of pigs sampled at the same age, in standard units.</li>
+<li><strong>Convergence slope:</strong> the rate at which a pig's community becomes more similar to the week-24 community, measured with Bray–Curtis or Aitchison distance.</li>
+<li><strong>Volatility:</strong> the average change in a pig's community between consecutive visits.</li>
+</ul>
